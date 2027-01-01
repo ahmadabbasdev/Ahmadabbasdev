@@ -53,6 +53,14 @@ FirmFox	Business setup platform. My contribution is frontend development for the
 
 Project descriptions reflect my contributions. Client and employer source code may be private or subject to confidentiality requirements.
 
+🧮 CalcDaily
+
+CalcDaily is a personal project: a free set of browser-based calculators built with Next.js and TypeScript. Each calculator explains how the result is calculated and includes a worked example.
+
+- [Loan Calculator](https://calcdaily.app/finance/loan-calculator): calculates reducing-balance and flat-rate loans and shows the repayment schedule.
+- [Unit Converter](https://calcdaily.app/math/unit-converter): converts length, weight, volume and temperature, with a printable table of common conversions.
+- [Source code](https://github.com/ahmadabbasdev/calculator)
+
 📊 GitHub Activity
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=ahmadabbasdev&show_icons=true&theme=transparent&hide_border=true" height="165" alt="GitHub statistics" />
